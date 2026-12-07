@@ -11,6 +11,8 @@ After you've gotten the game to work, download the files here, copy the "port" f
 
 # Features
 
+![Screenshot of the expert mode setting.](images/expert_mode.png)
+
 ## Difficulties
 There are two difficulties. The default difficulty is intended to be harder than the original game, but should still be fairly beatable with minimal knowledge of the game.
 
@@ -23,6 +25,8 @@ Instead of gatekey holders being simply another basic enemy, they've been given 
 The anger mechanic has been replaced with a "Break" mechanic. Attacks that deal damage will lower the new "Break" bar. Depleting it sets the enemy in "Break" status which reduces defense to 0.
 
 The stun mechanic has also been reworked to take advantage of this. In Dark Cloud 2, enemies will get stunned if you hit them with a melee attack enough times. This has been changed so that an enemy needs to be under "Break" status to be stunned.
+
+![Screenshot of Max fighting a sewer rat, but instead of the usual anger counter, there's a blue bar below the health bar.](images/break_gauge.png)
 
 ## Perfect Guarding
 Originally, guarding reduces all damage to 0 unless it had a piercing effect. To make guarding more impactful, when you guard, you will flash yellow and have a half-second "Perfect Guard" window where attacks deal 0 damage. Getting hit while perfect guarding also inflicts a 2-4 second status where enemies' break gauges go down faster.
@@ -79,7 +83,7 @@ The Dark Coin's effect has been reworked. Instead of dealing double damage but t
 
 The Bullseye Coin's effect has been slightly improved from a 10% chance of dealing 80% extra damage to a 10% of dealing 100% extra damage.
 
-Moon Flower Palace and the future are accessible in Chapter 8 (untested).
+Moon Flower Palace and the future are accessible in Chapter 8.
 
 #### Villagers
 Having Blinkhorn in the party now makes you run 40% faster.
